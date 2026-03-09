@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="ApplicationServices-Web.config Connection String" description="ApplicationServices Cadena de conexión que usa la aplicación en web.config para obtener acceso a la base de datos." defaultvalue="data source=.\SQLEXPRESS;Integrated Security=SSPI;AttachDBFilename=|DataDirectory|\aspnetdb.mdf;User Instance=true" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="obj\\Debug\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='ApplicationServices']/@connectionString" />
+  </parameter>
+  <parameter name="BaseURII-Web.config Connection String" description="BaseURII Cadena de conexión que usa la aplicación en web.config para obtener acceso a la base de datos." defaultvalue="Server=GALAX3; Database=URII; uid=sa; pwd=chimbuno_05;" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="obj\\Debug\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='BaseURII']/@connectionString" />
+  </parameter>
+  <parameter name="BaseUsuarios-Web.config Connection String" description="BaseUsuarios Cadena de conexión que usa la aplicación en web.config para obtener acceso a la base de datos." defaultvalue="Server=GALAXY; Database=USUARIOS; uid=sa; pwd=chimbuno_05;" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="obj\\Debug\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='BaseUsuarios']/@connectionString" />
+  </parameter>
+</parameters>

@@ -1,0 +1,22 @@
+D:\m\ActCoordenada\ActCoordenada\bin\ActCoordenada.dll
+D:\m\ActCoordenada\ActCoordenada\bin\ActCoordenada.pdb
+D:\m\ActCoordenada\ActCoordenada\obj\Debug\ResolveAssemblyReference.cache
+D:\m\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.dll
+D:\m\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.pdb
+D:\mauro\ActCoordenada\ActCoordenada\bin\ActCoordenada.dll
+D:\mauro\ActCoordenada\ActCoordenada\bin\ActCoordenada.pdb
+D:\mauro\ActCoordenada\ActCoordenada\obj\Debug\ResolveAssemblyReference.cache
+D:\mauro\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.dll
+D:\mauro\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.pdb
+C:\Users\nievamau\Documents\Visual Studio 2010\Projects\ActCoordenada\ActCoordenada\bin\ActCoordenada.dll
+C:\Users\nievamau\Documents\Visual Studio 2010\Projects\ActCoordenada\ActCoordenada\bin\ActCoordenada.pdb
+C:\Users\nievamau\Documents\Visual Studio 2010\Projects\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.dll
+C:\Users\nievamau\Documents\Visual Studio 2010\Projects\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.pdb
+C:\Users\nievamau\Documents\Visual Studio 2010\Projects\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.csprojResolveAssemblyReference.cache
+C:\IIS Backup\ActCoordenada\ActCoordenada\bin\ActCoordenada.dll.config
+C:\IIS Backup\ActCoordenada\ActCoordenada\bin\ActCoordenada.dll
+C:\IIS Backup\ActCoordenada\ActCoordenada\bin\ActCoordenada.pdb
+C:\IIS Backup\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.csproj.CoreCompileInputs.cache
+C:\IIS Backup\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.dll
+C:\IIS Backup\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.pdb
+C:\IIS Backup\ActCoordenada\ActCoordenada\obj\Debug\ActCoordenada.csproj.AssemblyReference.cache

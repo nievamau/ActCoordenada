@@ -1,0 +1,512 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F36E05CC-A867-4777-AE4B-30128AAC6D37}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ActCoordenada</RootNamespace>
+    <AssemblyName>ActCoordenada</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="About.aspx" />
+    <Content Include="Account\ChangePassword.aspx" />
+    <Content Include="Account\ChangePasswordSuccess.aspx" />
+    <Content Include="Account\Login.aspx" />
+    <Content Include="Account\Register.aspx" />
+    <Content Include="archivo\grid.xml" />
+    <Content Include="Error.aspx" />
+    <Content Include="Grilla.aspx" />
+    <Content Include="img\logo_telefonica_blanco2.gif" />
+    <Content Include="Inicio.aspx" />
+    <Content Include="Procesar.aspx" />
+    <Content Include="Scripts\Grilla.js" />
+    <Content Include="Styles\bootstrap.min.css" />
+    <Content Include="Styles\Encabezado.css" />
+    <Content Include="Styles\Error.css" />
+    <Content Include="Styles\Grilla.css" />
+    <Content Include="Styles\imgs\ar_left.gif" />
+    <Content Include="Styles\imgs\ar_left_abs.gif" />
+    <Content Include="Styles\imgs\ar_left_abs_dis.gif" />
+    <Content Include="Styles\imgs\ar_left_dis.gif" />
+    <Content Include="Styles\imgs\ar_right.gif" />
+    <Content Include="Styles\imgs\ar_right_abs.gif" />
+    <Content Include="Styles\imgs\ar_right_abs_dis.gif" />
+    <Content Include="Styles\imgs\ar_right_dis.gif" />
+    <Content Include="Styles\imgs\blanc.gif" />
+    <Content Include="Styles\imgs\blank.gif" />
+    <Content Include="Styles\imgs\combo_select.gif" />
+    <Content Include="Styles\imgs\combo_select_dhx_black.gif" />
+    <Content Include="Styles\imgs\combo_select_dhx_blue.gif" />
+    <Content Include="Styles\imgs\combo_select_dhx_skyblue.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\blanc.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\blank.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\folder.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\leaf.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\line.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\line1.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\line2.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\line3.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\line4.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\minus.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\minus1.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\minus2.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\minus3.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\minus4.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\minus5.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\plus.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\plus1.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\plus2.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\plus3.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\plus4.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\plus5.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\sort_asc.gif" />
+    <Content Include="Styles\imgs\csh_bluebooks\sort_desc.gif" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\1_bg_dayofweek.png" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\1_cell_hover.png" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\1_cell_selected.png" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\1_cell_today.png" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\arrow_down.gif" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\arrow_left.gif" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\arrow_right.gif" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\arrow_up.gif" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\bg_days.png" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\bg_main.gif" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\bg_main_time.gif" />
+    <Content Include="Styles\imgs\dhtmlxcalendar_dhx_terrace\clock.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\bg_active.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\bg_arrow.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\bg_def.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\dhxacc_bg.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\dhxacc_bg_hover.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\dhxacc_bg_normal.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\dhxacc_bg_sb.gif" />
+    <Content Include="Styles\imgs\dhxaccord_dhx_terrace\dhxacc_btns.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_center.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_center_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_justify.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_justify_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_left.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_left_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_right.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\align_right_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\bold.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\bold_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\buttons.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\clear.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\dhxeditor_bg_lite.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h1.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h1_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h2.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h2_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h3.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h3_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h4.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\h4_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\indent_dec.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\indent_dec_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\indent_inc.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\indent_inc_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\italic.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\italic_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\list_bullet.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\list_bullet_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\list_number.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\list_number_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\script_sub.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\script_sub_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\script_super.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\script_super_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\strike.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\strike_dis.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\underline.gif" />
+    <Content Include="Styles\imgs\dhxeditor_dhx_terrace\underline_dis.gif" />
+    <Content Include="Styles\imgs\dhxform_dhx_terrace\dhxform_btns.gif" />
+    <Content Include="Styles\imgs\dhxform_dhx_terrace\dhxform_chbxrd.gif" />
+    <Content Include="Styles\imgs\dhxform_dhx_terrace\dhxform_upload_buttons.gif" />
+    <Content Include="Styles\imgs\dhxform_dhx_terrace\dhxform_upload_uploading.gif" />
+    <Content Include="Styles\imgs\dhxlayout_dhx_terrace\bg_def.gif" />
+    <Content Include="Styles\imgs\dhxlayout_dhx_terrace\dhxlayout_bg_sb.gif" />
+    <Content Include="Styles\imgs\dhxlayout_dhx_terrace\dhxlayout_btns.gif" />
+    <Content Include="Styles\imgs\dhxlayout_dhx_terrace\dhxlayout_drag_hor.gif" />
+    <Content Include="Styles\imgs\dhxlayout_dhx_terrace\dhxlayout_drag_ver.gif" />
+    <Content Include="Styles\imgs\dhxlayout_dhx_terrace\dhxlayout_progress.gif" />
+    <Content Include="Styles\imgs\dhxlayout_dhx_terrace\dhxlayout_progress_global.gif" />
+    <Content Include="Styles\imgs\dhxmenu_dhx_terrace\dhtmlxmenu_chrd.gif" />
+    <Content Include="Styles\imgs\dhxmenu_dhx_terrace\dhtmlxmenu_loader.gif" />
+    <Content Include="Styles\imgs\dhxmenu_dhx_terrace\dhtmlxmenu_subar.gif" />
+    <Content Include="Styles\imgs\dhxmenu_dhx_terrace\dhxmenu_bg_item.gif" />
+    <Content Include="Styles\imgs\dhxmenu_dhx_terrace\dhxmenu_bg_item_sel.gif" />
+    <Content Include="Styles\imgs\dhxmenu_dhx_terrace\dhxmenu_bg_subsep.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_arrow.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_i_normal.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_i_normal_24.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_i_normal_32.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_i_normal_48.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_normal.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_normal_24.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_normal_32.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_normal_48.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_over.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_over_24.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_over_32.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_over_48.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_slider.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_slider_line.gif" />
+    <Content Include="Styles\imgs\dhxtoolbar_dhx_terrace\bg_sub_sep.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\active\header_bg.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\active\icon_blank.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\active\icon_normal.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\active\progress.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\buttons.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\inactive\header_bg.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\inactive\icon_blank.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\inactive\icon_normal.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\inactive\progress.gif" />
+    <Content Include="Styles\imgs\dhxwins_dhx_terrace\statusbar_bg.gif" />
+    <Content Include="Styles\imgs\dhx_simple_sep.png" />
+    <Content Include="Styles\imgs\dhx_terrace\close.png" />
+    <Content Include="Styles\imgs\dhx_terrace\dhx_terrace_bottom.gif" />
+    <Content Include="Styles\imgs\dhx_terrace\dhx_terrace_left.gif" />
+    <Content Include="Styles\imgs\dhx_terrace\dhx_terrace_right.gif" />
+    <Content Include="Styles\imgs\dhx_terrace\dhx_terrace_top.gif" />
+    <Content Include="Styles\imgs\dyn_.gif" />
+    <Content Include="Styles\imgs\dyn_down.gif" />
+    <Content Include="Styles\imgs\dyn_up.gif" />
+    <Content Include="Styles\imgs\false.gif" />
+    <Content Include="Styles\imgs\folder.gif" />
+    <Content Include="Styles\imgs\green.gif" />
+    <Content Include="Styles\imgs\header_bg.gif" />
+    <Content Include="Styles\imgs\header_bg_60.gif" />
+    <Content Include="Styles\imgs\icons_books\blanc.gif" />
+    <Content Include="Styles\imgs\icons_books\blank.gif" />
+    <Content Include="Styles\imgs\icons_books\book.gif" />
+    <Content Include="Styles\imgs\icons_books\books.gif" />
+    <Content Include="Styles\imgs\icons_books\books_cat.gif" />
+    <Content Include="Styles\imgs\icons_books\cd.gif" />
+    <Content Include="Styles\imgs\icons_books\dvd.gif" />
+    <Content Include="Styles\imgs\icons_books\dvds.gif" />
+    <Content Include="Styles\imgs\icons_books\item_chk0.gif" />
+    <Content Include="Styles\imgs\icons_books\item_chk0_dis.gif" />
+    <Content Include="Styles\imgs\icons_books\item_chk1.gif" />
+    <Content Include="Styles\imgs\icons_books\item_chk1_dis.gif" />
+    <Content Include="Styles\imgs\icons_books\leaf.gif" />
+    <Content Include="Styles\imgs\icons_books\line.gif" />
+    <Content Include="Styles\imgs\icons_books\line1.gif" />
+    <Content Include="Styles\imgs\icons_books\line2.gif" />
+    <Content Include="Styles\imgs\icons_books\line3.gif" />
+    <Content Include="Styles\imgs\icons_books\line4.gif" />
+    <Content Include="Styles\imgs\icons_books\minus.gif" />
+    <Content Include="Styles\imgs\icons_books\minus1.gif" />
+    <Content Include="Styles\imgs\icons_books\minus2.gif" />
+    <Content Include="Styles\imgs\icons_books\minus3.gif" />
+    <Content Include="Styles\imgs\icons_books\minus4.gif" />
+    <Content Include="Styles\imgs\icons_books\minus5.gif" />
+    <Content Include="Styles\imgs\icons_books\music.gif" />
+    <Content Include="Styles\imgs\icons_books\plus.gif" />
+    <Content Include="Styles\imgs\icons_books\plus1.gif" />
+    <Content Include="Styles\imgs\icons_books\plus2.gif" />
+    <Content Include="Styles\imgs\icons_books\plus3.gif" />
+    <Content Include="Styles\imgs\icons_books\plus4.gif" />
+    <Content Include="Styles\imgs\icons_books\plus5.gif" />
+    <Content Include="Styles\imgs\icons_books\radio_chk0.gif" />
+    <Content Include="Styles\imgs\icons_books\radio_chk0_dis.gif" />
+    <Content Include="Styles\imgs\icons_books\radio_chk1.gif" />
+    <Content Include="Styles\imgs\icons_books\radio_chk1_dis.gif" />
+    <Content Include="Styles\imgs\icons_books\sort_asc.gif" />
+    <Content Include="Styles\imgs\icons_books\sort_desc.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\blanc.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\blank.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\folder.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\item_chk0.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\item_chk0_dis.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\item_chk1.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\item_chk1_dis.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\leaf.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\line.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\line1.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\line2.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\line3.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\line4.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\minus.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\minus1.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\minus2.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\minus3.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\minus4.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\minus5.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\plus.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\plus1.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\plus2.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\plus3.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\plus4.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\plus5.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\radio_chk0.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\radio_chk0_dis.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\radio_chk1.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\radio_chk1_dis.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\sort_asc.gif" />
+    <Content Include="Styles\imgs\icons_greenfolders\sort_desc.gif" />
+    <Content Include="Styles\imgs\imageloaderror.gif" />
+    <Content Include="Styles\imgs\item_chk0.gif" />
+    <Content Include="Styles\imgs\item_chk0_dis.gif" />
+    <Content Include="Styles\imgs\item_chk1.gif" />
+    <Content Include="Styles\imgs\item_chk1_dis.gif" />
+    <Content Include="Styles\imgs\leaf.gif" />
+    <Content Include="Styles\imgs\minus.gif" />
+    <Content Include="Styles\imgs\plus.gif" />
+    <Content Include="Styles\imgs\radio_chk0.gif" />
+    <Content Include="Styles\imgs\radio_chk0_dis.gif" />
+    <Content Include="Styles\imgs\radio_chk1.gif" />
+    <Content Include="Styles\imgs\radio_chk1_dis.gif" />
+    <Content Include="Styles\imgs\red.gif" />
+    <Content Include="Styles\imgs\results.gif" />
+    <Content Include="Styles\imgs\skinA_header.png" />
+    <Content Include="Styles\imgs\skinB_header.png" />
+    <Content Include="Styles\imgs\skinC_header.png" />
+    <Content Include="Styles\imgs\skinC_top_left.gif" />
+    <Content Include="Styles\imgs\skinC_top_right.gif" />
+    <Content Include="Styles\imgs\skinD_bottom_left.gif" />
+    <Content Include="Styles\imgs\skinD_bottom_right.gif" />
+    <Content Include="Styles\imgs\skinD_header.png" />
+    <Content Include="Styles\imgs\skin_light_header.png" />
+    <Content Include="Styles\imgs\skin_modern_header.png" />
+    <Content Include="Styles\imgs\sky_blue_grid.gif" />
+    <Content Include="Styles\imgs\sky_blue_sel.png" />
+    <Content Include="Styles\imgs\sky_blue_sel2.png" />
+    <Content Include="Styles\imgs\sort_asc.gif" />
+    <Content Include="Styles\imgs\sort_desc.gif" />
+    <Content Include="Styles\imgs\true.gif" />
+    <Content Include="Styles\Inicio.css" />
+    <Content Include="Styles\style_DhtmlxGrid\dhtmlx.css" />
+    <Content Include="Styles\dhtmlx_Web\Blue\dhtmlx_custom.css" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhtmlxcalendar_dhx_web\arrow_left.png" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhtmlxcalendar_dhx_web\arrow_left_hover.png" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhtmlxcalendar_dhx_web\arrow_right.png" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhtmlxcalendar_dhx_web\arrow_right_hover.png" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhtmlxcalendar_dhx_web\bg_days.png" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhtmlxcalendar_dhx_web\bg_main.png" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxaccord_dhx_web\dhxacc_bg.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxaccord_dhx_web\dhxacc_btns.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxeditor_dhx_web\dhxeditor_bg_lite.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxform_dhx_web\dhxform_btns.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxform_dhx_web\dhxform_chbxrd.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxgrid_dhx_web\separator.png" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxlayout_dhx_web\dhxlayout_bg_sb.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxlayout_dhx_web\dhxlayout_btns.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxlayout_dhx_web\dhxlayout_drag_hor.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxlayout_dhx_web\dhxlayout_drag_ver.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxmenu_dhx_web\dhxmenu_subselbg.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxmenu_dhx_web\dhxmenu_topbg.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxmenu_dhx_web\dhxmenu_topselbg.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxtoolbar_dhx_web\dhxtoolbar_imgs.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxwins_dhx_web\active\progress.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxwins_dhx_web\buttons.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhxwins_dhx_web\inactive\progress.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhx_web\dhx_web_bottom.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhx_web\dhx_web_left.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhx_web\dhx_web_right.gif" />
+    <Content Include="Styles\dhtmlx_Web\imgs\dhx_web\dhx_web_top.gif" />
+    <Content Include="img\glyphicons-halflings-white.png" />
+    <Content Include="img\glyphicons-halflings.png" />
+    <Content Include="Scripts\script_Dhtmlx\Combobox\dhtmlxcombo.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxcommon.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxgrid.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxgridcell.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxgrid_excell_cntr.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxgrid_filter.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxgrid_hmenu.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxgrid_splt.js" />
+    <Content Include="Scripts\script_Dhtmlx\Grid\dhtmlxgrid_srnd.js" />
+    <Content Include="Scripts\script_Dhtmlx\Menu\dhtmlxcommon.js" />
+    <Content Include="Scripts\script_Dhtmlx\Menu\dhtmlxmenu.js" />
+    <Content Include="Scripts\script_Dhtmlx\Menu\dhtmlxmenu_ext.js" />
+    <Content Include="Styles\Site.css" />
+    <Content Include="Default.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Scripts\jquery-1.4.1-vsdoc.js" />
+    <Content Include="Scripts\jquery-1.4.1.js" />
+    <Content Include="Scripts\jquery-1.4.1.min.js" />
+    <Content Include="Styles\style_DhtmlxGrid\dhtmlxcombo.css" />
+    <Content Include="Styles\style_DhtmlxGrid\dhtmlxgrid.css" />
+    <Content Include="Styles\style_DhtmlxGrid\dhtmlxgrid_dhx_skyblue.css" />
+    <Content Include="Styles\style_DhtmlxGrid\dhtmlxgrid_hmenu.css" />
+    <Content Include="Styles\style_DhtmlxGrid\dhtmlxmenu_dhx_skyblue.css" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.designer.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error.aspx.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error.aspx.designer.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Grilla.aspx.cs">
+      <DependentUpon>Grilla.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Grilla.aspx.designer.cs">
+      <DependentUpon>Grilla.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Inicio.aspx.cs">
+      <DependentUpon>Inicio.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Inicio.aspx.designer.cs">
+      <DependentUpon>Inicio.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Procesar.aspx.cs">
+      <DependentUpon>Procesar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Procesar.aspx.designer.cs">
+      <DependentUpon>Procesar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Consultas\" />
+    <Folder Include="Styles\dhtmlx_Terrace\Terrace\" />
+    <Folder Include="Styles\imgs\grid\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\Web.config" />
+    <Content Include="Site.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Styles\dhtmlx_Web\imgs\dhtmlxcalendar_dhx_web\Thumbs.db" />
+    <None Include="Styles\imgs\csh_bluebooks\Thumbs.db" />
+    <None Include="Styles\imgs\icons_books\Thumbs.db" />
+    <None Include="Styles\imgs\icons_greenfolders\Thumbs.db" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>8628</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

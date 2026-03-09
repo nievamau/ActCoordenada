@@ -1,0 +1,6 @@
+C:\IIS Backup\ActCoordenada\ActCoordenada\bin\ActCoordenada.dll.config
+C:\IIS Backup\ActCoordenada\ActCoordenada\bin\ActCoordenada.dll
+C:\IIS Backup\ActCoordenada\ActCoordenada\bin\ActCoordenada.pdb
+C:\IIS Backup\ActCoordenada\ActCoordenada\obj\Release\ActCoordenada.csproj.CoreCompileInputs.cache
+C:\IIS Backup\ActCoordenada\ActCoordenada\obj\Release\ActCoordenada.dll
+C:\IIS Backup\ActCoordenada\ActCoordenada\obj\Release\ActCoordenada.pdb
